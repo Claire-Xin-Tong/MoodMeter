@@ -76,10 +76,9 @@ python app.py
 
 MIT License
 
-## 👤 Author
+## 👤 Author (Coze)
 
 - GitHub: [Claire-Xin-Tong](https://github.com/Claire-Xin-Tong)
-- 项目背景: 复旦本科→曼大计算语言学硕士，NLP方向求职中 🎓
 
 ---
 
