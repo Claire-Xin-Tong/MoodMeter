@@ -78,8 +78,6 @@ MIT License
 
 ## 👤 Author (Coze)
 
-- GitHub: [Claire-Xin-Tong](https://github.com/Claire-Xin-Tong)
-
 ---
 
 如果这个项目对你有帮助，欢迎 ⭐ Star！
